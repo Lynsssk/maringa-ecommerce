@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10141d">
+
+    <title>Maringá E-commerce | Gestão Operacional</title>
+
+    <link rel="stylesheet" href="./static/css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+    <script src="./static/js/app.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-logo">M</div>
+
+                <div class="brand-info">
+                    <h2>MARINGÁ</h2>
+                    <span>E-COMMERCE</span>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <span class="sidebar-label">MENU PRINCIPAL</span>
+
+                <nav class="navigation">
+
+                    <button class="nav-item active" data-page="dashboard">
+                        <span class="nav-icon">◫</span>
+                        Dashboard
+                    </button>
+
+                    <button class="nav-item" data-page="pedidos">
+                        <span class="nav-icon">▤</span>
+                        Pedidos
+                    </button>
+
+                    <button class="nav-item" data-page="separacao">
+                        <span class="nav-icon">▣</span>
+                        Separação
+                    </button>
+
+                    <button class="nav-item" data-page="transferencias">
+                        <span class="nav-icon">⇄</span>
+                        Transferências
+                    </button>
+
+                    <button class="nav-item" data-page="conferencia">
+                        <span class="nav-icon">☑</span>
+                        Conferência
+                    </button>
+
+                    <button class="nav-item" data-page="expedicao">
+                        <span class="nav-icon">▧</span>
+                        Expedição
+                    </button>
+
+                </nav>
+            </div>
+
+            <div class="sidebar-section">
+                <span class="sidebar-label">ESTOQUE</span>
+
+                <nav class="navigation">
+
+                    <button class="nav-item" data-page="estoque">
+                        <span class="nav-icon">▦</span>
+                        Produtos
+                    </button>
+
+                    <button class="nav-item" data-page="estoque-ecommerce">
+                        <span class="nav-icon">▤</span>
+                        Estoque E-commerce
+                    </button>
+
+                </nav>
+            </div>
+
+            <div class="sidebar-section">
+                <span class="sidebar-label">GESTÃO</span>
+
+                <nav class="navigation">
+
+                    <button class="nav-item" data-page="indicadores">
+                        <span class="nav-icon">▥</span>
+                        Indicadores
+                    </button>
+
+                    <button class="nav-item" data-page="historico">
+                        <span class="nav-icon">◷</span>
+                        Histórico
+                    </button>
+
+                </nav>
+            </div>
+
+            <div class="sidebar-bottom">
+
+                <div class="system-status">
+                    <span class="status-indicator"></span>
+
+                    <div>
+                        <strong>Sistema demonstrativo</strong>
+                        <small>Protótipo local</small>
+                    </div>
+                </div>
+
+                <div class="user-profile">
+                    <div class="user-avatar">OP</div>
+
+                    <div>
+                        <strong>Operador</strong>
+                        <small>Estoque E-commerce</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN -->
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div class="topbar-left">
+                    <div class="breadcrumb">
+                        <span>Mar​ingá</span>
+                        <span class="breadcrumb-separator">/</span>
+                        <strong id="page-title">Dashboard</strong>
+                    </div>
+
+                    <p id="page-subtitle">
+                        Visão geral da operação de e-commerce
+                    </p>
+                </div>
+
+                <div class="topbar-right">
+
+                    <div class="demo-indicator">
+                        <span></span>
+                        Ambiente de demonstração
+                    </div>
+
+                    <div class="topbar-avatar">OP</div>
+
+                </div>
+
+            </header>
+
+
+            <!-- PAGE CONTENT -->
+            <section id="page-content" class="page-content">
+
+                <div class="loading-screen">
+                    Carregando sistema...
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="footer">
+                <span>Maringá E-commerce</span>
+                <span>Protótipo de gestão operacional</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
